@@ -1,0 +1,16 @@
+{
+  "name": "Carina 常用菜谱",
+  "short_name": "菜谱",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fff8ef",
+  "theme_color": "#f7efe4",
+  "icons": [
+    {
+      "src": "public/images/drive-first.jpeg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
